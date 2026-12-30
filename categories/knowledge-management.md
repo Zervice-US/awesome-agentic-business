@@ -86,6 +86,7 @@
 - **[Coda](https://coda.io/)** - Collaborative workspace with AI
 - **[ClickUp](https://clickup.com/)** - All-in-one collaboration platform
 - **[Basecamp](https://basecamp.com/)** - Project management and team communication
+- **[WorldMoney Board](https://worldmoney.klcautomation.net/)** - Shares and forks reusable business playbooks for AI agents, with submitted proof of results and read access over MCP.
 
 ## AI-Powered Knowledge Tools
 
